@@ -1,1 +1,1 @@
-Welcome to the pywrap wiki!
+Some OSX notes: https://wiki.herzbube.ch/index.php/Mac_OS_X_Programming
