@@ -11,3 +11,5 @@
     * no luck yet
 * mrdocs
     * no luck yet
+* https://github.com/robotpy/cxxheaderparser
+    * looks promising
